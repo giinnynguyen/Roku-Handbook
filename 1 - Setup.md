@@ -1,5 +1,5 @@
 # 1. Về Roku
-Là 1 thiết bị để stream OTT video ra màn hình TV, phát triển bởi công ty Roku Inc. <br>
+Là 1 thiết bị sex-top box để stream OTT video ra màn hình TV, phát triển bởi công ty Roku Inc. <br>
 Roku chạy hệ điều hành Roku (Roku OS), những app chạy trên thiết bị này gọi là Roku channel.
 
 _Chú thích: OTT là viết tắt của Over-The-Top, dùng để chỉ các dịch vụ cung cấp nội dung (video, âm thanh, tin nhắn, gọi điện) trực tiếp qua kết nối Internet, thay vì thông qua các hạ tầng truyền thống như truyền hình cáp, vệ tinh hay mạng viễn thông cellular.<br>
