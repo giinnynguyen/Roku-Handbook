@@ -46,7 +46,7 @@ Step by step:<br>
 3. Bật camera laptop:<br>
 ![3](https://im8lr.wordpress.com/wp-content/uploads/2026/09/img_0375.jpg?w=1440)
 
-Với laptop window, bạn sẽ thấy biểu tượng để switch qua video capture và camera ở góc trên bên phải. Sau khi chuyển qua video capture và thấy hiện màn hình Roku thì tức là bạn đã connect thành công.<br>
+Với laptop window, bạn sẽ thấy biểu tượng để switch qua video capture ở góc trên bên phải. Sau khi chuyển qua video capture và thấy hiện màn hình Roku thì tức là bạn đã connect thành công.<br>
 
 Đối với Mac thì camera của Mac khi bật capture video thì nó sẽ bị ngược, do đó nếu dùng Mac thì cần tải OBS để stream. https://obsproject.com/<br>
 
