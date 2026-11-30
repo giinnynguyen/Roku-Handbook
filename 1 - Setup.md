@@ -75,7 +75,7 @@ RALE: để inspect và chỉnh sửa UI mà không cần phải build lại app
 Resource Monitor: để check performance, Rendezvous
 
 + Violetbug: https://appimage.github.io/violetbug/<br>
-Thay vì debug console ở cursor, dùng debug qua port 8085 ở violetbug sẽ build nhanh hơn
+Thay vì dùng debug console của cursor, dùng debug qua port 8085 ở violetbug cho giao diện đồ hoạ trực quan hơn
 
 + Charles proxy: https://www.charlesproxy.com/<br>
-Inspect api data, fake data, block api, simulate slow network.
+Inspect api data, mock data, block api, simulate slow network.
