@@ -34,7 +34,7 @@ Note: Roku hiện có 3 cấu hình từ cao tới thấp: Roku Ultra, Roku Expr
 Nếu không có device thì cũng có thể dùng simulator (VD: brs-desktop simulator), nhưng khi cần test để pass cert thì vẫn cần có device thật._
 
 # 3. Setup sideloading:
-Bình thường muốn load app lên Roku device thì phải pass Roku cert và publish lên channel store. Sideloading sẽ cho phép upload dev channel lên Roku để testing.<br>
+Bình thường muốn load app lên Roku device thì phải pass Roku cert và publish lên channel store. Sideloading sẽ cho phép upload dev channel lên Roku để testing trong quá trình phát triển.<br>
 
 Step by step:<br>
 1. Bạn cắm dây nguồn cho Roku -> expect là Roku sáng đèn như này<br>
