@@ -8,7 +8,7 @@ OTT Video: phổ biến có Netflix, Disney+, YouTube, Amazon Prime Video, Apple
 ![CTV: Connected TV](https://im8lr.wordpress.com/wp-content/uploads/2026/09/8e123440-7a73-45e1-b7b5-b6ac14f96279-16572-00000bb9c1875985_file.jpg)
 
 Roku có design UI 10-foot (gọi tắt là 10ft device): chuẩn design thường hiển thị ở màn hình TV.<br>
-10ft UI có text hiển thị lớn, simple navigation với remote, và 1 concept quan trọng là focus. <br>
+10ft UI có text hiển thị lớn, sử dụng remote để navigation, và 1 concept quan trọng là focus. <br>
 _(Bạn navigate tới UI text, button nào thì component đó có focus, bạn click OK ở remote để chọn)._
 
 Roku-OS là 1 hệ điều hành base trên Linux với mục đích cho streamming. Roku-OS viết bằng C++. Mỗi channel trong Roku-OS được chạy ở Brightscript virtual machine, là sandbox nên khi 1 app bị lỗi thì sẽ ko crash cả hệ thống. Brightscript virtual machine là runtime engine tương tự Javascript engine nhưng mà Brightscript engine thì nó dùng UI framework riêng của nó là Scenegraph và Brightscript.
