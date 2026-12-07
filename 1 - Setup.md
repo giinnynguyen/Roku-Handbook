@@ -1,81 +1,94 @@
-# 1. Về Roku
-Là 1 thiết bị set-top box để stream OTT video ra màn hình TV, phát triển bởi công ty Roku.  (_sex-top box là 1 thiết bị để biến TV thường thành Smart TV_) <br>
-Roku chạy hệ điều hành Roku (Roku OS), những app chạy trên thiết bị này gọi là Roku channel.
+# 1. About Roku
+As an OTT video streaming set-top box developed by Roku, Inc. (A set-top box is a device used to turn a regular TV into a Smart TV).
 
-_Chú thích: OTT là viết tắt của Over-The-Top, dùng để chỉ các dịch vụ cung cấp nội dung (video, âm thanh, tin nhắn, gọi điện) trực tiếp qua kết nối Internet, thay vì thông qua các hạ tầng truyền thống như truyền hình cáp, vệ tinh hay mạng viễn thông cellular.<br>
-OTT Video: phổ biến có Netflix, Disney+, YouTube, Amazon Prime Video, Apple TV+_
+Roku runs on its dedicated operating system (Roku OS), and applications running on this platform are called Roku channels.
+
+Note: OTT stands for Over-The-Top, referring to services that deliver content (video, audio, messaging, calls) directly via an internet connection, bypassing traditional broadcasting infrastructures such as cable, satellite, or cellular networks.
+
+OTT Video examples: Netflix, Disney+, YouTube, Amazon Prime Video, Apple TV+, etc.
 
 ![CTV: Connected TV](https://im8lr.wordpress.com/wp-content/uploads/2026/09/8e123440-7a73-45e1-b7b5-b6ac14f96279-16572-00000bb9c1875985_file.jpg)
 
-Roku có design UI 10-foot (gọi tắt là 10ft device): chuẩn design thường hiển thị ở màn hình TV.<br>
-10ft UI có text hiển thị lớn, sử dụng remote để navigation, và 1 concept quan trọng là focus. <br>
-_(Bạn navigate tới UI nào thì component đó có focus, bạn click OK ở remote để chọn nó. Button thường được gọi là CTA - Call To Action)._
+Roku features a 10-foot UI design (referred to as a 10ft device), which is the standard design layout optimized for TV screens.
 
-Roku-OS là 1 hệ điều hành base trên Linux với tuỳ chỉnh dành riêng cho mục đích cho streamming. Roku-OS viết bằng C++. Mỗi channel trong Roku-OS được chạy ở Brightscript virtual machine, là sandbox nên khi 1 app bị lỗi thì sẽ ko crash cả hệ thống. Brightscript virtual machine là runtime engine tương tự Javascript engine nhưng mà Brightscript engine thì nó dùng UI framework riêng của nó là Scenegraph và Brightscript.
+The 10ft UI utilizes large text display, relies on a remote control for navigation, and heavily centers around a key concept called focus.
 
-Khi develop một Roku channel, bạn dùng programming language là BrightScript và Scenegraph. Hai công cụ này hoạt động tương tự giống như HTML và JS ở web vậy. Scenegraph đóng vai trò render UI, Brightscript đóng vai trò xử lý business logic, animation, fetch data, model, parser,…
+(Whichever UI element you navigate to gains focus, and you click "OK" on the remote to select it. Action buttons are commonly referred to as CTAs—Calls To Action).
 
-Khi code app Roku xong, bạn deploy app của bạn lên Roku channel store. Bạn sẽ cần tuân thủ các quy định kiểm duyệt của Roku, gọi là Roku Certification.<br>
-Sau khi publish app, bạn sẽ có được 1 đường link channel của bạn. Bạn chỉ cần đăng nhập tài khoản Roku (tài khoản đã liên kết với thiết bị Roku của bạn), truy cập đường link này và nhấn Add Channel. Ngay lập tức, ứng dụng sẽ tự động được đồng bộ và xuất hiện trên thiết bị Roku của bạn.
+Roku OS is a Linux-based operating system customized specifically for streaming purposes, written in C++. Each channel on Roku OS runs inside a BrightScript virtual machine, which operates as a sandbox environment so that if an application crashes, it will not bring down the entire system. The BrightScript virtual machine functions similarly to a JavaScript engine, but it utilizes its own proprietary UI framework composed of SceneGraph and BrightScript.
 
-# 2. Các thiết bị cần có để dev Roku:
-Một laptop (mac hoặc window đều được)<br>
-Một con Roku + remote + tai nghe (khi mua sẽ kèm trong box)
+When developing a Roku channel, you use BrightScript and SceneGraph as your programming languages. These two tools work similarly to HTML and JS in web development: SceneGraph acts as the UI rendering engine, while BrightScript handles business logic, animations, data fetching, modeling, parsing, and more.
+
+Once you finish coding your Roku app, you deploy it to the Roku Channel Store, which requires compliance with Roku’s review and compliance guidelines known as Roku Certification.
+
+After publishing the app, you will receive a direct channel link. You simply log in to your Roku account (the account linked to your physical Roku device), access this link, and click "Add Channel." The application will instantly synchronize and appear on your Roku device.
+
+# 2. Hardware Requirements for Roku Development
+A laptop (either Mac or Windows)<br>
+A Roku device + remote + headphones (included in the box)
 ![Roku](https://im8lr.wordpress.com/wp-content/uploads/2026/09/fc9ed424-73f9-47da-a2e1-ea8b818a1772-16572-00000bb828882496_file.jpg)
 
-Một cáp HDMI
+A HDMI cable
 ![HDMI](https://im8lr.wordpress.com/wp-content/uploads/2026/09/8d6797ab-7f4d-4b85-a1d4-20dde8f6f168-16572-00000bb8479865c2_file.jpg)
 
-Một HDMI Video capture
+An HDMI video capture card
 ![Capture](https://im8lr.wordpress.com/wp-content/uploads/2026/09/bc84d62f-4ea2-42e6-aa0d-744120bc5570-16572-00000bb8699199a7_file.jpg)
 
-_(Optional) Một màn hình rời (khi code dùng 2 màn hình sẽ thoải mái hơn nhiều. Một màn hình code, một màn hình hiển thị màn hình Roku).<br>
-Note: Roku hiện có 3 cấu hình từ cao tới thấp: Roku Ultra, Roku Express, Roku low-end. Giá tiền cũng sẽ khác nhau, có thể đặt mua qua trang chủ của Roku.<br>
-Nếu không có device thì cũng có thể dùng simulator (VD: brs-desktop simulator), nhưng khi cần test để pass cert thì vẫn cần có device thật._
+_Optional) An external monitor (using dual monitors makes coding much more comfortable—one screen for your code, and the other for displaying the Roku output).
 
-# 3. Setup sideloading:
-Bình thường muốn load app lên Roku device thì phải pass Roku cert và publish lên channel store. Sideloading sẽ cho phép upload dev channel lên Roku để testing trong quá trình phát triển.<br>
+Note: Roku currently offers three tiers ranging from high-end to low-end: Roku Ultra, Roku Express, and low-end models. Prices vary, and devices can be ordered directly from the official Roku website.
 
-Step by step:<br>
-1. Bạn cắm dây nguồn cho Roku -> expect là Roku sáng đèn như này<br>
-![1](https://im8lr.wordpress.com/wp-content/uploads/2026/09/img_0373.jpg?w=1440)
+If you don't have a physical device, you can use a simulator (e.g., the brs-desktop simulator). However, physical hardware is still required for final testing to pass certification._
 
-2. Cắm dây hdmi vào cổng roku, đầu còn lại gắn vào hdmi video capture, cắm capture vào usb port ở laptop<br>
-![2](https://im8lr.wordpress.com/wp-content/uploads/2026/09/img_0374.jpg?w=1440)
+3. Setting Up Sideloading:
+Normally, deploying an app to a Roku device requires passing Roku Certification and publishing it to the Channel Store. Sideloading allows you to upload a development channel directly to your Roku device for testing during the development process.
 
-3. Bật camera laptop:<br>
-![3](https://im8lr.wordpress.com/wp-content/uploads/2026/09/img_0375.jpg?w=1440)
+Step-by-step:
+Plug the Roku into a power source -> the Roku indicator light should turn on as shown below:
 
-Với laptop window, bạn sẽ thấy biểu tượng để switch qua video capture ở góc trên bên phải. Sau khi chuyển qua video capture và thấy hiện màn hình Roku thì tức là bạn đã connect thành công.<br>
+Plug the HDMI cable into the Roku port, connect the other end to the HDMI video capture card, and plug the capture card into a USB port on your laptop.
 
-Đối với Mac thì camera của Mac khi bật capture video thì nó sẽ bị ngược, do đó nếu dùng Mac thì cần tải OBS để stream. https://obsproject.com/<br>
+Open your laptop's camera app:
 
-4. Để bật sideload bạn cần bật developer mode và follow steps ở đây: https://developer.roku.com/dev/docs/first-steps<br>
+On Windows laptops, you will see an icon in the top right corner to switch to the video capture device. Once switched, if you see the Roku screen displayed, the connection is successful.
 
-Lưu ý quan trọng: Máy tính của bạn và network của Roku phải kết nối cùng 1 mạng thì mới sideload được.<br>
+On Mac, the built-in camera app will mirror or invert the video capture feed, so Mac users will need to download and use OBS Studio to stream the feed: https://obsproject.com/
 
+4. To enable sideloading, you need to turn on Developer Mode by following the steps provided here: https://developer.roku.com/dev/docs/first-steps
 
-Hướng dẫn ở link của trang chủ Roku sẽ deploy file zip lên IP address của Roku.<br>
-(Mình sẽ hướng dẫn deploy Roku bằng nodejs ở bài sau).<br>
+Important Note: Your computer and the Roku device must be connected to the same local network for sideloading to work.
 
-# 4. Port:
+The official Roku guide explains how to deploy a .zip file directly to your Roku's IP address.
 
-Hai port quan trọng trong quá trình phát triển là 8085 và 8086.<br>
-+ Port 8085 (telnet) — BrightScript debug console. Runtime errors, print output, and stack traces appear here. Keep a telnet session open whenever you sideload.
-+ Port 8060 (HTTP, ECP) — External Control Protocol. Send keypresses, query device info, and launch channels programmatically. Useful for automation and integration testing.
+(I will cover how to deploy Roku apps using Node.js in the next article).
+
+# 4. Ports:
+
+Two important ports used during the development process are 8085 and 8086.
+
+Port 8085 (telnet) — BrightScript debug console. Runtime errors, print output, and stack traces appear here. Keep a telnet session open whenever you sideload.
+
+Port 8060 (HTTP, ECP) — External Control Protocol. Send keypresses, query device info, and launch channels programmatically. Useful for automation and integration testing.
 
 # 5. Tools:
-+ IDE: Có thể dùng visual code hoặc Cursor.<br>
-Cài Brightscript extension: https://marketplace.visualstudio.com/items?itemName=RokuCommunity.brightscript
+IDE: You can use VS Code or Cursor.
 
-+ Roku dev tool: https://devtools.web.roku.com/<br>
-Một số tool mình hay dùng:<br>
-Roku remote tool: để nhập text từ bàn phím laptop thay vì nhập text từ remote<br>
-RALE: để inspect và chỉnh sửa UI mà không cần phải build lại app, giống Developer Tools inspect của html<br>
-Resource Monitor: để check performance, Rendezvous
+Install the BrightScript extension: https://marketplace.visualstudio.com/items?itemName=RokuCommunity.brightscript
 
-+ Violetbug: https://appimage.github.io/violetbug/<br>
-Thay vì dùng debug console của cursor, dùng debug qua port 8085 ở violetbug cho giao diện đồ hoạ trực quan hơn
+Roku Developer Tools: https://devtools.web.roku.com/
 
-+ Charles proxy: https://www.charlesproxy.com/<br>
-Inspect api data, mock data, block api, simulate slow network.
+Some tools I frequently use:
+
+Roku Remote Tool: To type text using your laptop keyboard instead of the physical remote.
+
+RALE (Roku Application Live Inspector): To inspect and edit the UI without rebuilding the app, similar to HTML Developer Tools in web browsers.
+
+Resource Monitor: To check performance and monitor Rendezvous calls.
+
+Violetbug: https://appimage.github.io/violetbug/
+
+Instead of using the Cursor/VS Code debug console, you can debug through port 8085 in Violetbug for a more intuitive graphical interface.
+
+Charles Proxy: https://www.charlesproxy.com/
+
+To inspect API data, mock data, block APIs, and simulate slow network conditions.
